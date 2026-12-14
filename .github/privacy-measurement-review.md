@@ -8,7 +8,8 @@
 - [사실: 앱 저장소 doyoonear/cyber-mallangi main 2bd4d8b] Singular Kids SDK 12.16.0, 동의 전 미실행·만 18세 확인·설정의 측정 끄기(`InstallationMeasurementCoordinator.swift`), PostHog 3.69.5 설정과 이벤트(`AnalyticsService.swift`), PostHog 호스트 `https://us.i.posthog.com`(`AnalyticsConfiguration.swift`), 앱이 여는 주소 `https://doyoonear.github.io/mallangi/privacy/`(`AppText.swift`, 언어 구분 없음), 일본어 앱 이름 もちもちスクイーズ(`config/app-store-branding.json`), 스토어 카테고리 LIFESTYLE·ENTERTAINMENT(아동 카테고리 아님, `fastlane/metadata/*category.txt`)를 확인했습니다.
 - [사실: 2026-12-15 공개 문서 조회] Singular 개인정보 처리방침·약관(2026-07-12 갱신)에서 Singular Labs, Inc.의 처리자 지위, privacy@singular.net, 하위 처리자 AWS(미국), 보관은 Service Entitlement 기간·계약 종료 시 삭제를 확인했습니다. PostHog 문서에서 요금제별 이벤트 보관 기간(1년~최대 7년)과 IP 저장·GeoIP 기본 동작을 확인했습니다. PostHog 법인 주소·개인정보 연락 메일은 확인하지 못해 개인정보 안내 페이지 링크로 대신했습니다.
 - 바뀐 내용: "향후 버전" 표현을 1.2.0 제공으로 바꾸고, 한국 개인정보 보호법의 처리방침 항목(보유 기간과 파기, 처리 위탁·국외 이전의 받는 자·시기·방법·거부 방법, 권리 행사, 안전성 확보 조치, 보호책임자, 권익 침해 구제, 변경)과 일본 개인정보보호법의 외국 제3자 제공 정보(국가, 미국 제도 정보, 받는 자의 조치)를 넣었습니다. 일본어판 제품명을 もちもちスクイーズ로 맞추고, 주소에 언어 표시가 없을 때 기기 언어의 본문으로 이동하는 인라인 스크립트를 넣었습니다.
-- 넣지 않은 내용(확인 필요): PostHog 처리의 법적 근거, 실제 PostHog 요금제 보관 기간, Singular 계약의 실제 보관 기간, 광고 매체(X 등) 연결 여부, 보호책임자 성명, 일본 사업자 주소·성명 공표 여부, 문의 메일 보관 기간, 관리 화면 접근 통제.
+- 넣지 않은 내용(확인 필요): PostHog 처리의 법적 근거, 실제 PostHog 요금제 보관 기간, Singular 계약의 실제 보관 기간, 광고 매체(X 등) 연결 여부, 일본 사업자 주소 공표 여부, 문의 메일 보관 기간, 관리 화면 접근 통제.
+- [선택 26-12-15] 사용자가 개인정보 보호책임자와 일본법상 사업자 이름을 "App Store 판매자로 표시되는 개발자 이름 + 기존 문의 메일"로 표기하고 실명을 따로 쓰지 않기로 했습니다. 이름은 앱 저장소 `fastlane/metadata/copyright.txt`의 "© 2026 Doyoon Lee"를 근거로 Doyoon Lee로 적었습니다.
 
 ## 2026-12-10 통합(PR #2): 요청과 적용 범위
 
