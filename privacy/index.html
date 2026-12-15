@@ -85,7 +85,7 @@
       <p>설치 경로 측정 선택(허용·거부), 만 18세 이상 확인 여부, 동의 안내 버전은 기기 안에만 저장합니다. 생년월일은 묻거나 저장하지 않습니다. PostHog와 Singular SDK도 동작에 필요한 식별자와 설정값을 기기에 저장합니다. 이는 웹사이트의 쿠키와 비슷한 역할을 하며, 앱을 삭제하면 앱이 기기에 저장한 선택 기록과 PostHog 식별자도 함께 삭제됩니다.</p>
 
       <h4>라. 이메일 문의</h4>
-      <p>이메일로 문의하시면 보내신 이메일 주소와 내용을 답변을 위해서만 사용합니다. 앱이 자동으로 수집하는 정보와는 별개입니다.</p>
+      <p>이메일로 문의하시면 보내신 이메일 주소와 내용을 답변을 위해서만 사용하고, 문의 처리가 끝난 날부터 1년 동안 보관한 뒤 삭제합니다. 앱이 자동으로 수집하는 정보와는 별개입니다.</p>
 
       <h3>2. 설치 경로 측정 동의와 철회</h3>
       <p>앱을 실행한 뒤 나오는 설치 경로 측정 화면에서 거부할 수 있습니다. 동의한 뒤에도 앱의 <strong>설정 → 설치 경로 측정 → 측정 끄기</strong>에서 언제든 철회할 수 있습니다. 철회하면 Singular의 이후 측정과 전송이 멈추고, 다음 실행에서도 Singular를 시작하지 않습니다. <strong>이미 전송된 정보가 바로 삭제되지는 않으며,</strong> 3항의 보유 기간이 지나면 삭제됩니다. 그 전에 삭제를 원하시면 5항의 방법으로 요청해 주세요. 이 선택과 철회는 Singular에만 적용되며 PostHog 분석을 끄지 않습니다.</p>
@@ -94,6 +94,7 @@
       <ul>
         <li><strong>PostHog:</strong> 수집일로부터 2년 동안 보관하고, 기간이 지나면 삭제합니다.</li>
         <li><strong>Singular:</strong> 수집일로부터 2년 동안 보관하고, 기간이 지나면 삭제합니다.</li>
+        <li><strong>이메일 문의:</strong> 문의 처리가 끝난 날부터 1년 동안 보관하고, 기간이 지나면 삭제합니다.</li>
         <li><strong>기기 저장 정보:</strong> 앱을 삭제하면 함께 삭제됩니다.</li>
         <li><strong>파기 방법:</strong> 전자 파일 형태로만 처리하며, 각 서비스가 제공하는 삭제 기능으로 지웁니다.</li>
       </ul>
@@ -209,7 +210,7 @@
       <p>Your install-measurement choice (allow or decline), whether you confirmed being at least 18, and the consent-notice version are stored only on your device. We never ask for or store your date of birth. The PostHog and Singular SDKs also store identifiers and settings they need on the device, similar to cookies on a website. Deleting the app removes the choice record and PostHog identifier that the app stored on the device.</p>
 
       <h4>D. Email inquiries</h4>
-      <p>If you email us, we use your email address and message only to reply. This is separate from the information the app collects automatically.</p>
+      <p>If you email us, we use your email address and message only to reply, and keep them for 1 year after your inquiry is resolved, then delete them. This is separate from the information the app collects automatically.</p>
 
       <h3>2. Install-measurement consent and withdrawal</h3>
       <p>You can decline on the install-measurement screen shown after you open the app. After agreeing, you can withdraw at any time in the app under <strong>Settings → Install measurement → Turn measurement off</strong>. Withdrawal stops future Singular measurement and transmissions, and Singular will not start on later launches. <strong>Data already sent is not deleted immediately;</strong> it is deleted when the retention period in section 3 ends. To request earlier deletion, see section 5. This choice applies only to Singular and does not turn off PostHog analytics.</p>
@@ -218,6 +219,7 @@
       <ul>
         <li><strong>PostHog:</strong> kept for 2 years from the date of collection, then deleted.</li>
         <li><strong>Singular:</strong> kept for 2 years from the date of collection, then deleted.</li>
+        <li><strong>Email inquiries:</strong> kept for 1 year after the inquiry is resolved, then deleted.</li>
         <li><strong>Data stored on the device:</strong> removed when you delete the app.</li>
         <li><strong>How data is deleted:</strong> data exists only in electronic form and is deleted using each service’s deletion tools.</li>
       </ul>
@@ -324,7 +326,7 @@
       <p>インストール計測の選択（許可・拒否）、18歳以上であることの確認結果、同意案内のバージョンは端末内にのみ保存します。生年月日を尋ねたり保存したりすることはありません。PostHogとSingularのSDKも、動作に必要な識別子と設定値を端末に保存します。これはウェブサイトのCookieに近い役割です。アプリを削除すると、本アプリが端末に保存した選択の記録とPostHogの識別子も削除されます。</p>
 
       <h4>D. メールでのお問い合わせ</h4>
-      <p>メールでお問い合わせいただいた場合、メールアドレスと内容は返信のためにのみ使用します。本アプリが自動的に取得する情報とは別のものです。</p>
+      <p>メールでお問い合わせいただいた場合、メールアドレスと内容は返信のためにのみ使用し、お問い合わせへの対応が完了した日から1年間保存した後に削除します。本アプリが自動的に取得する情報とは別のものです。</p>
 
       <h3>2. インストール計測への同意と撤回</h3>
       <p>アプリの起動後に表示されるインストール計測の画面で拒否できます。同意した後も、アプリの<strong>設定 → インストール計測 → 計測をオフにする</strong>からいつでも撤回できます。撤回すると、以降のSingularによる計測と送信が停止し、次回以降の起動でもSingularは開始されません。<strong>すでに送信された情報はすぐには削除されず、</strong>3の保存期間が過ぎると削除されます。それより前の削除をご希望の場合は、5の方法でご依頼ください。この選択と撤回はSingularにのみ適用され、PostHog分析は停止しません。</p>
@@ -333,6 +335,7 @@
       <ul>
         <li><strong>PostHog：</strong>取得日から2年間保存し、期間が過ぎると削除します。</li>
         <li><strong>Singular：</strong>取得日から2年間保存し、期間が過ぎると削除します。</li>
+        <li><strong>メールでのお問い合わせ：</strong>対応が完了した日から1年間保存し、期間が過ぎると削除します。</li>
         <li><strong>端末内の情報：</strong>アプリを削除すると削除されます。</li>
         <li><strong>削除の方法：</strong>電子データとしてのみ取り扱い、各サービスが提供する削除機能で削除します。</li>
       </ul>
