@@ -8,7 +8,7 @@
 - [사실: 앱 저장소 doyoonear/cyber-mallangi main 2bd4d8b] Singular Kids SDK 12.16.0, 동의 전 미실행·만 18세 확인·설정의 측정 끄기(`InstallationMeasurementCoordinator.swift`), PostHog 3.69.5 설정과 이벤트(`AnalyticsService.swift`), PostHog 호스트 `https://us.i.posthog.com`(`AnalyticsConfiguration.swift`), 앱이 여는 주소 `https://doyoonear.github.io/mallangi/privacy/`(`AppText.swift`, 언어 구분 없음), 일본어 앱 이름 もちもちスクイーズ(`config/app-store-branding.json`), 스토어 카테고리 LIFESTYLE·ENTERTAINMENT(아동 카테고리 아님, `fastlane/metadata/*category.txt`)를 확인했습니다.
 - [사실: 2026-12-15 공개 문서 조회] Singular 개인정보 처리방침·약관(2026-07-12 갱신)에서 Singular Labs, Inc.의 처리자 지위, privacy@singular.net, 하위 처리자 AWS(미국), 보관은 Service Entitlement 기간·계약 종료 시 삭제를 확인했습니다. PostHog 문서에서 요금제별 이벤트 보관 기간(1년~최대 7년)과 IP 저장·GeoIP 기본 동작을 확인했습니다. PostHog 법인 주소·개인정보 연락 메일은 이때 확인하지 못했습니다(아래 리뷰 반영에서 추가).
 - 바뀐 내용: "향후 버전" 표현을 1.2.0 제공으로 바꾸고, 한국 개인정보 보호법의 처리방침 항목(보유 기간과 파기, 처리 위탁·국외 이전의 받는 자·시기·방법·거부 방법, 권리 행사, 안전성 확보 조치, 보호책임자, 권익 침해 구제, 변경)과 일본 개인정보보호법의 외국 제3자 제공 정보(국가, 미국 제도 정보, 받는 자의 조치)를 넣었습니다. 일본어판 제품명을 もちもちスクイーズ로 맞추고, 주소에 언어 표시가 없을 때 기기 언어의 본문으로 이동하는 인라인 스크립트를 넣었습니다.
-- 넣지 않은 내용(확인 필요): PostHog 처리의 법적 근거, 실제 PostHog 요금제 보관 기간, Singular 계약의 실제 보관 기간, 광고 매체(X 등) 연결 여부, 일본 사업자 주소 공표 여부, 문의 메일 보관 기간, 관리 화면 접근 통제.
+- 넣지 않은 내용(확인 필요): PostHog 처리의 법적 근거, 실제 PostHog 요금제 보관 기간, Singular 계약의 실제 보관 기간, 광고 매체(X 등) 연결 여부(아래 리뷰 반영에서 확인), 일본 사업자 주소 공표 여부, 문의 메일 보관 기간, 관리 화면 접근 통제.
 - [선택 26-12-15] 개인정보 보호책임자와 일본법상 사업자는 "App Store 판매자로 표시되는 개발자 이름 + 기존 문의 메일"로 표기합니다. 이름은 앱 저장소 `fastlane/metadata/copyright.txt`의 "© 2026 Doyoon Lee"를 근거로 Doyoon Lee로 적었습니다.
 
 ### 같은 날 리뷰 반영
@@ -20,7 +20,8 @@
 - [제안] 근거 조항: PostHog 처리는 제15조제1항제4호(계약 이행), 국외 이전은 제28조의8제1항제3호 가목(방침 공개)으로 적었습니다. 제3호가 "계약의 체결 및 이행을 위한 처리위탁"을 요구하므로 처리 근거도 같은 계약 이행으로 맞췄습니다. 제6호(정당한 이익)를 쓰는 안도 있습니다. 법률 판단이라 병합 전에 확인이 필요합니다. Singular는 동의(제15조제1항제1호, 제28조의8제1항제1호)이며, 앱 동의 화면에도 받는 자·연락처·나라·전송 시기와 방법·보유 기간을 넣었습니다(doyoonear/cyber-mallangi PR #53).
 - [사실: 리뷰 문서의 posthog.com/privacy 조회, 26-12-15] PostHog Inc., 2261 Market Street #4008, San Francisco, CA 94114, privacy@posthog.com을 연락처로 적었습니다.
 - 바뀐 내용: 삭제·열람 요청은 앱이 식별자를 보여 주지 않으므로 "찾을 수 있는 범위에서 처리하고, 찾지 못하면 그 사실과 이유를 알림"으로 바꿨습니다. Singular가 IP로 대략적 위치를 추정할 수 있다는 문장, 두 회사의 DPA에 따른 보호 조치, 이전 국가 행을 넣었습니다. Singular의 "결제·매출 정보 보내지 않음"과 "리타겟팅 사용 안 함" 단정은 빼고, 1.2.0에 인앱 결제가 없다는 사실과 앱 설정으로 끈 기능(클립보드 귀속, ODM, 자동 구매 기록)과 딥링크 처리 미등록만 남겼습니다. 일본어판에 주소는 요청 시 지체 없이 알린다는 문장과 開示等 수수료 없음을 넣었습니다. 영어판 "outside your country"를 "to the United States"로 고쳤습니다.
-- 남은 확인: Singular 목적 문구와 '추적 아님' 판단은 광고 매체(X) 연결 확인 결과가 나올 때까지 지금 문구를 둡니다. 이메일 문의 보관 기간은 정하지 않았습니다. 2년 보관을 PostHog·Singular에서 실제로 지키는 방법(요금제·계약 보관 기간이 2년보다 길 때 삭제 절차)과 Singular SDK가 실제로 보내는 항목(설치 영수증·User-Agent 포함 여부)은 확인하지 않았습니다.
+- [사실 26-12-15, 조율자가 Singular 대시보드에서 확인] Partner Configuration에 파트너가 없고(X 포함 광고 매체 연결·postback 없음), SKAdNetwork 모델 설정이 없으며, 앱 Mallangi는 Not set up·이벤트 수신 없음입니다. 그래서 Singular 목적을 설치·실행 수와 유입 경로의 집계 측정으로 고치고, 제3자 제공 없음과 "광고 매체를 연결하면 방침을 먼저 개정하고 필요하면 ATT 동의를 받는다"를 세 언어에 넣었습니다.
+- 남은 확인: 이메일 문의 보관 기간은 정하지 않았습니다. 2년 보관을 PostHog·Singular에서 실제로 지키는 방법(요금제·계약 보관 기간이 2년보다 길 때 삭제 절차)과 Singular SDK가 실제로 보내는 항목(설치 영수증·User-Agent 포함 여부)은 확인하지 않았습니다.
 
 ## 2026-12-10 통합(PR #2): 요청과 적용 범위
 
