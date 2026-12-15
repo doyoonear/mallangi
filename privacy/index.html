@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>말랑이 개인정보 처리방침 · Mallangi Privacy Policy</title>
-  <meta name="description" content="말랑이의 PostHog 앱 품질 분석과 향후 버전의 선택적 Singular 설치 측정 안내. Privacy information in 한국어, English, 日本語.">
+  <title>말랑이 개인정보 처리방침 · Mallangi Privacy Policy · もちもちスクイーズ プライバシーポリシー</title>
+  <meta name="description" content="말랑이(Mallangi, もちもちスクイーズ) 앱의 PostHog 앱 이용 분석과 선택형 Singular 설치 경로 측정 안내. Privacy information in 한국어, English, 日本語.">
   <style>
     :root { color-scheme: dark; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #03050d; color: #f8fbff; }
     * { box-sizing: border-box; }
@@ -17,9 +17,11 @@
     h1 { margin: 0 0 12px; font-size: clamp(30px, 7vw, 48px); letter-spacing: -.04em; }
     h2 { margin: 0 0 12px; font-size: 28px; }
     h3 { margin: 30px 0 10px; font-size: 21px; }
+    h4 { margin: 22px 0 8px; font-size: 17px; color: #f8fbff; }
     p, li, nav { color: #d5d9e0; line-height: 1.7; font-size: 16px; overflow-wrap: anywhere; }
     li + li { margin-top: 10px; }
     ul { padding-inline-start: 24px; }
+    ul ul { margin-top: 8px; }
     .muted { color: #b9c0cd; }
     .back, .top { display: inline-block; padding: 12px 0; }
     .back { margin-bottom: 6px; }
@@ -34,7 +36,7 @@
     <a class="back" href="../" lang="en">← Mallangi</a>
     <header>
       <h1>말랑이 개인정보 처리방침</h1>
-      <p lang="en">Privacy Policy for Mallangi</p>
+      <p><span lang="en">Privacy Policy for Mallangi</span> · <span lang="ja">もちもちスクイーズ プライバシーポリシー</span></p>
       <nav class="languages" aria-label="언어 / Language / 言語">
         <a href="#ko" lang="ko" hreflang="ko">한국어</a>
         <a href="#en" lang="en" hreflang="en">English</a>
@@ -44,123 +46,370 @@
 
     <article class="card" id="ko" lang="ko" aria-labelledby="title-ko" tabindex="-1">
       <h2 id="title-ko">개인정보 처리방침 · 한국어</h2>
-      <p class="muted">기존 앱 품질 분석 안내 적용일: <time datetime="2026-11-25">2026년 11월 25일</time></p>
-      <p>말랑이는 간단한 디지털 감각 놀이 앱입니다. 어떤 조작이 유용한지 파악하고 앱을 개선하기 위해, 이름 대신 임의 식별자를 사용하는 제한된 이용 정보를 PostHog로 분석합니다.</p>
-      <p class="notice"><strong>버전별 적용 범위:</strong> 현재 출시 버전 1.1.2는 PostHog를 사용하며 Singular 설치 측정은 포함하지 않습니다. 아래 Singular 안내는 향후 <strong>설치 측정 선택 화면을 제공하는 버전</strong>에만 적용됩니다. 해당 기능은 아직 출시되지 않았습니다.</p>
+      <p class="muted">시행일: <time datetime="2026-12-15">2026년 12월 15일</time></p>
+      <p>말랑이(영문 Mallangi, 일본어 もちもちスクイーズ, 이하 ‘앱’)는 간단한 디지털 감각 놀이 앱입니다. 앱 개발자(이하 ‘개발자’)는 앱을 개선하고 광고 성과를 집계로 측정하기 위해 아래와 같이 제한된 정보를 처리합니다. 계정 생성이나 로그인이 필요하지 않으며, 앱에서 이름·이메일·전화번호를 입력받지 않습니다.</p>
+      <div class="notice">
+        <p><strong>한눈에 보기</strong></p>
+        <ul>
+          <li><strong>PostHog 앱 이용 분석:</strong> 모든 이용자에게 적용됩니다. 설치별 임의 식별자, 조작 범주, 기기·앱 정보, IP 주소를 처리합니다.</li>
+          <li><strong>Singular 설치 경로 측정(선택):</strong> 앱 버전 1.2.0부터 제공합니다. 만 18세 이상임을 확인하고 동의한 경우에만 동작하며, 설정에서 언제든 끌 수 있습니다.</li>
+          <li>두 서비스 모두 미국에서 처리됩니다. 광고 식별자(IDFA)는 수집하지 않습니다.</li>
+        </ul>
+      </div>
 
-      <h3>1. PostHog: 기존 앱 품질 분석</h3>
-      <p>앱 열기, 놀이 조작 범주(누르기·끌기·늘리기), 대략적인 터치 영역(가운데·왼쪽·오른쪽·위·아래), 터치 수와 지속 시간 구간, 선택한 말랑이 종류와 색상 변경, 소리 설정 변경, 설정 화면이나 지원 링크 열기, App Store 평점 요청 시점 등을 수집합니다. 같은 설치에서 발생한 이벤트의 흐름을 구분하기 위해 설치별로 임의 생성한 식별자를 사용합니다.</p>
-      <p>PostHog는 이벤트에 앱 버전·빌드·번들 식별자, 기기 모델·유형, 운영체제 버전, 화면 크기, 언어, 시간대, Wi-Fi·셀룰러 연결 구분, TestFlight·사이드로드 여부, 익명 세션 식별자와 PostHog SDK 버전을 함께 기록합니다.</p>
-      <p>분석 처리는 미국의 PostHog, Inc.에서 이루어집니다. PostHog는 각 이벤트와 함께 기기 네트워크 연결의 IP 주소를 받아 저장하고, 이를 이용해 대략적인 위치(국가·지역·도시 수준)를 추정합니다. 앱은 기기의 위치 서비스를 요청하거나 사용하지 않습니다. 이 PostHog 분석 정보를 광고에 사용하거나 광고 네트워크·데이터 중개업체와 공유하거나 제3자 정보와 결합하지 않습니다. PostHog 분석으로 다른 앱이나 웹사이트에서의 활동을 추적하지 않습니다.</p>
-      <p><strong>PostHog 분석은 아래 Singular 설치 측정 선택과 별개입니다.</strong> 설치 측정을 거부하거나 철회해도 기존 PostHog 분석은 계속됩니다.</p>
-
-      <h3>2. Singular: 향후 버전의 선택적 설치 측정</h3>
-      <p>광고를 통한 앱 설치와 이용 시작을 측정하기 위해 Singular Labs, Inc.의 서비스를 추가할 예정입니다. 해당 버전에서는 사용자가 만 18세 이상임을 확인하고 명시적으로 동의한 뒤에만 Singular SDK가 시작됩니다. 동의하지 않은 상태에서는 앱을 시작해도 Singular가 실행되지 않으며, 만 18세 미만은 이 측정에 참여할 수 없습니다.</p>
-      <p>생년월일은 수집하지 않습니다. 만 18세 이상 확인 여부, 설치 측정 선택 상태와 동의 안내 버전만 기기에 저장합니다. 동의하지 않아도 앱의 모든 기능을 이용할 수 있습니다.</p>
+      <h3>1. 처리하는 정보와 목적</h3>
+      <h4>가. PostHog 앱 이용 분석</h4>
       <ul>
-        <li><strong>처리될 수 있는 정보:</strong> 설치·세션 정보, IDFV(개발사별 기기 식별자) 또는 SDK 기기 식별자, 기기·운영체제·앱 정보, IP 주소 등 접속 정보입니다.</li>
-        <li><strong>전송에서 제외할 정보:</strong> IDFA(광고 식별자), 이름, 이메일, 생년월일, 말랑이 조작 상세와 매출 정보입니다. 클립보드를 통한 설치 출처 확인, 딥링크와 리타겟팅은 사용하지 않도록 구성할 예정입니다.</li>
+        <li><strong>목적:</strong> 어떤 조작이 쓰이는지 파악해 앱을 개선합니다(앱 품질 분석).</li>
+        <li><strong>이용 기록:</strong> 앱 열기, 놀이 조작 범주(누르기·끌기·늘리기), 대략적인 터치 영역(가운데·왼쪽·오른쪽·위·아래), 터치 수와 지속 시간 구간, 선택한 말랑이 종류와 색상 변경, 소리 설정 변경, 설정 화면·개인정보 처리방침·지원 페이지·이메일 문의 열기, App Store 평점 요청 시점.</li>
+        <li><strong>식별자:</strong> 같은 설치에서 생긴 기록을 구분하기 위해 설치별로 임의 생성한 식별자와 익명 세션 식별자를 사용합니다.</li>
+        <li><strong>기술 정보:</strong> 앱 이름·버전·빌드·번들 식별자, 기기 모델·유형, 운영체제 버전, 화면 크기, 언어, 시간대, Wi-Fi·셀룰러 연결 구분, TestFlight·사이드로드 여부, PostHog SDK 버전.</li>
+        <li><strong>IP 주소와 대략적 위치:</strong> PostHog는 각 기록과 함께 기기 네트워크 연결의 IP 주소를 받아 저장하고, 이를 이용해 국가·지역·도시 수준의 대략적인 위치를 추정합니다. 앱은 기기의 위치 서비스를 요청하거나 사용하지 않습니다.</li>
+        <li><strong>수집 방법:</strong> 앱을 사용하는 동안 기록이 자동으로 만들어져 인터넷으로 전송됩니다. 별도의 동의 절차 없이 처리합니다.</li>
+        <li><strong>동의 없이 처리하는 근거:</strong> 앱 서비스를 제공하고 그 품질을 유지하기 위해 필요한 처리로서 「개인정보 보호법」 제15조제1항제4호(정보주체와의 계약 이행)에 따라 처리합니다. 미국으로의 처리 위탁·국외 이전은 같은 법 제28조의8제1항제3호 가목에 따라 4항의 사항을 이 방침에 공개하고 이전합니다.</li>
       </ul>
-      <p>Singular의 설치 측정은 광고 목적의 별도 처리이며, 위 PostHog 분석에 대한 광고 이용·공유 제한 설명과 구분됩니다.</p>
+      <p>PostHog 분석 정보는 광고에 사용하지 않고, 광고 네트워크·데이터 중개업체와 공유하거나 다른 회사의 정보와 결합하지 않습니다. PostHog 분석으로 다른 앱이나 웹사이트에서의 활동을 추적하지 않습니다.</p>
 
-      <h3>3. 설치 측정 동의와 철회</h3>
-      <p>설치 측정 선택 화면에서 거부할 수 있으며, 동의한 뒤에도 앱 설정에서 언제든 철회할 수 있습니다. 철회하면 Singular의 이후 추적과 전송을 중단합니다. <strong>이미 전송된 정보가 자동으로 삭제되는 것은 아닙니다.</strong> 삭제 문의는 아래 연락처를 이용해 주세요. 이 선택과 철회는 Singular에만 적용되며 PostHog 분석을 끄지 않습니다.</p>
+      <h4>나. Singular 설치 경로 측정(선택)</h4>
+      <ul>
+        <li><strong>목적:</strong> 앱의 설치·실행 수와 유입 경로를 집계해 광고 성과를 측정합니다.</li>
+        <li><strong>제3자 제공:</strong> 없습니다. Singular가 받은 기기 단위 정보는 광고 매체 등 다른 회사에 넘기지 않으며, 2026년 12월 15일 기준 Singular에 연결된 광고 매체도 없습니다. 앞으로 광고 매체를 연결하게 되면 이 방침을 먼저 개정하고, 필요하면 앱에서 추적 허용(App Tracking Transparency) 동의를 받습니다.</li>
+        <li><strong>조건:</strong> 앱 버전 1.2.0부터 제공합니다. 만 18세 이상임을 확인하고 명시적으로 동의한 경우에만 Singular SDK가 시작됩니다. 동의하기 전이나 거부한 경우에는 앱을 실행해도 Singular가 동작하지 않으며, 만 18세 미만은 이 측정에 참여할 수 없습니다. 동의하지 않아도 앱의 모든 기능을 이용할 수 있습니다.</li>
+        <li><strong>처리하는 정보:</strong> 설치·앱 실행(세션) 정보, IDFV(개발사별 기기 식별자) 또는 Singular SDK 기기 식별자, 기기·운영체제·앱 정보, IP 주소 등 접속 정보. Singular는 IP 주소로 국가·지역 수준의 대략적인 위치를 추정할 수 있습니다.</li>
+        <li><strong>처리 근거:</strong> 이용자의 동의(「개인정보 보호법」 제15조제1항제1호). 동의 화면에서 보내는 항목, 받는 자와 연락처, 나라, 전송 시기와 방법, 보유 기간을 함께 알립니다. 미국으로의 처리 위탁·국외 이전은 PostHog와 같이 같은 법 제28조의8제1항제3호 가목에 따라 4항의 사항을 이 방침에 공개하고 이전합니다.</li>
+        <li><strong>보내지 않는 정보:</strong> 광고 식별자(IDFA), 이름, 이메일, 생년월일, 말랑이를 조작한 내용. 앱 버전 1.2.0에는 인앱 결제 기능이 없습니다. 클립보드를 이용한 설치 출처 확인, 자동 구매 기록은 끄도록 설정했고, Google의 기기 내 전환 측정(ODM) 연동은 사용하지 않으며, 딥링크 처리는 등록하지 않았습니다.</li>
+        <li><strong>Apple SKAdNetwork:</strong> 동의한 경우 Apple의 집계형 설치 측정 기능(SKAdNetwork)에 설치 사실을 나타내는 값(0)만 기록합니다.</li>
+      </ul>
 
-      <h3>4. 국외 처리와 보관</h3>
-      <p>PostHog 분석 정보는 앱 이용 중 네트워크를 통해 미국의 PostHog, Inc.로 전송됩니다. 향후 설치 측정 제공 버전에서 동의하면, Singular가 실행되는 동안 위 설치 측정 정보가 네트워크를 통해 미국의 Singular Labs, Inc.에 전달되어 처리될 수 있습니다. Singular의 데이터 처리 계약에는 미국의 AWS(Amazon Web Services, Inc.)가 데이터·클라우드 저장을 위한 하위 처리자로 기재되어 있습니다.</p>
-      <p>Singular 처리 정보의 보관기간은 말랑이에 적용되는 서비스 계약(Service Entitlement)에 따라 정해집니다. 자세한 내용은 <a href="https://www.singular.net/terms/">Singular 약관의 Data Processing Agreement</a>를 참고해 주세요. <a href="https://www.singular.net/privacy-policy/">Singular 개인정보 처리방침</a>에는 웹사이트 방문자·기업 고객 정보에 대한 안내도 포함되어 있으므로, 그 전체가 말랑이 앱의 수집 항목을 뜻하지는 않습니다.</p>
+      <h4>다. 기기에만 저장되는 정보</h4>
+      <p>설치 경로 측정 선택(허용·거부), 만 18세 이상 확인 여부, 동의 안내 버전은 기기 안에만 저장합니다. 생년월일은 묻거나 저장하지 않습니다. PostHog와 Singular SDK도 동작에 필요한 식별자와 설정값을 기기에 저장합니다. 이는 웹사이트의 쿠키와 비슷한 역할을 하며, 앱을 삭제하면 앱이 기기에 저장한 선택 기록과 PostHog 식별자도 함께 삭제됩니다.</p>
 
-      <h3>5. 수집하지 않는 정보와 기기 기능</h3>
-      <p>앱은 이름, 이메일, 계정 정보, 광고 식별자(IDFA), 연락처, GPS 기반의 정확한 위치, 원시 터치 좌표·터치 식별자, 터치 압력·속도·이동 원시 데이터를 수집하지 않습니다. 지원되는 기기에서 햅틱 피드백을 사용하며 앱에 포함된 효과음을 재생합니다. 카메라, 마이크, 사진, 연락처나 위치 접근 권한은 요청하지 않습니다.</p>
-      <p>계정 생성이나 로그인이 필요하지 않습니다. 아동을 포함한 이용자에게 이름·이메일 같은 직접 식별 정보를 의도적으로 수집하지 않습니다. Singular의 만 18세 이상 확인은 설치 측정에만 적용되며, 기존 PostHog 분석에 대한 설명은 위와 같습니다.</p>
-      <p>1.1.2의 앱 내 네트워크 전송은 위에서 설명한 PostHog 분석에 한정되며, 다른 네트워크 기능은 제공하지 않습니다. 향후 설치 측정 제공 버전에서는 동의한 경우 Singular 전송이 추가됩니다.</p>
+      <h4>라. 이메일 문의</h4>
+      <p>이메일로 문의하시면 보내신 이메일 주소와 내용을 답변을 위해서만 사용하고, 문의 처리가 끝난 날부터 1년 동안 보관한 뒤 삭제합니다. 앱이 자동으로 수집하는 정보와는 별개입니다.</p>
 
-      <h3>6. 문의와 삭제 요청</h3>
-      <p>개인정보 문의나 PostHog·Singular 데이터 삭제 요청은 <a href="mailto:mallangi.support@gmail.com">mallangi.support@gmail.com</a>으로 보내 주세요. 앱 버전과 문의할 서비스를 알려 주시면 확인에 도움이 됩니다. 로그인 계정이 없어 해당 설치의 데이터를 찾기 위한 추가 정보가 필요할 수 있습니다. 삭제는 자동으로 이루어지지 않으며, 대상 정보를 식별하고 PostHog·Singular 각 서비스에서 처리 가능한 범위를 확인한 뒤 절차를 안내하겠습니다.</p>
-      <p>문의 메일로 직접 보내신 이메일 주소와 내용은 문의 응대를 위해 사용합니다. 위의 앱 수집 제외 항목과는 구분됩니다. Singular의 개인정보 문의 주소는 <a href="mailto:privacy@singular.net">privacy@singular.net</a>입니다.</p>
-      <p><a href="./2026-08-13.html" hreflang="en">이전 정책: 2026년 8월 13일 적용 안내(영문)</a></p>
+      <h3>2. 설치 경로 측정 동의와 철회</h3>
+      <p>앱을 실행한 뒤 나오는 설치 경로 측정 화면에서 거부할 수 있습니다. 동의한 뒤에도 앱의 <strong>설정 → 설치 경로 측정 → 측정 끄기</strong>에서 언제든 철회할 수 있습니다. 철회하면 Singular의 이후 측정과 전송이 멈추고, 다음 실행에서도 Singular를 시작하지 않습니다. <strong>이미 전송된 정보가 바로 삭제되지는 않으며,</strong> 3항의 보유 기간이 지나면 삭제됩니다. 그 전에 삭제를 원하시면 5항의 방법으로 요청해 주세요. 이 선택과 철회는 Singular에만 적용되며 PostHog 분석을 끄지 않습니다.</p>
+
+      <h3>3. 보유 기간과 파기</h3>
+      <ul>
+        <li><strong>PostHog:</strong> 수집일로부터 2년 동안 보관하고, 기간이 지나면 삭제합니다.</li>
+        <li><strong>Singular:</strong> 수집일로부터 2년 동안 보관하고, 기간이 지나면 삭제합니다.</li>
+        <li><strong>이메일 문의:</strong> 문의 처리가 끝난 날부터 1년 동안 보관하고, 기간이 지나면 삭제합니다.</li>
+        <li><strong>기기 저장 정보:</strong> 앱을 삭제하면 함께 삭제됩니다.</li>
+        <li><strong>파기 방법:</strong> 전자 파일 형태로만 처리하며, 각 서비스가 제공하는 삭제 기능으로 지웁니다.</li>
+      </ul>
+
+      <h3>4. 처리 위탁과 국외 이전</h3>
+      <p>개발자는 분석과 측정을 아래 미국 회사에 맡기며(처리 위탁), 이 과정에서 정보가 미국으로 이전됩니다. 두 회사는 개발자와 맺은 데이터 처리 계약(DPA)에 따라 개발자를 대신해 정보를 처리하는 수탁자(처리자)입니다. 국외 이전의 근거는 PostHog는 1-가, Singular는 1-나에 적었습니다.</p>
+      <ul>
+        <li><strong>PostHog Inc.</strong> (미국)
+          <ul>
+            <li>이전하는 정보: 1-가의 정보</li>
+            <li>이전 국가: 미국</li>
+            <li>이전 시기와 방법: 앱을 사용하는 동안 기록이 생길 때마다 암호화된 인터넷 연결(HTTPS)로 전송</li>
+            <li>이용 목적과 보유 기간: 앱 품질 분석, 수집일로부터 2년</li>
+            <li>연락처: 2261 Market Street #4008, San Francisco, CA 94114, USA · <a href="mailto:privacy@posthog.com">privacy@posthog.com</a> (<a href="https://posthog.com/privacy">PostHog 개인정보 안내</a>)</li>
+            <li>보호 조치: PostHog의 데이터 처리 계약(DPA)에 따라 개발자의 지시 범위에서만 처리합니다.</li>
+            <li>거부 방법과 효과: 앱에는 PostHog 분석만 따로 끄는 설정이 없습니다. 이전을 원하지 않으시면 앱 사용을 중단하고 앱을 삭제할 수 있으며, 이미 전송된 정보의 삭제는 5항의 방법으로 요청할 수 있습니다.</li>
+          </ul>
+        </li>
+        <li><strong>Singular Labs, Inc.</strong> (미국)
+          <ul>
+            <li>이전하는 정보: 1-나의 정보</li>
+            <li>이전 국가: 미국</li>
+            <li>이전 시기와 방법: 동의한 뒤 앱을 실행·사용하는 동안 인터넷으로 전송</li>
+            <li>이용 목적과 보유 기간: 설치 경로 측정, 수집일로부터 2년</li>
+            <li>연락처: <a href="mailto:privacy@singular.net">privacy@singular.net</a></li>
+            <li>보호 조치: Singular 약관에 포함된 데이터 처리 계약(DPA)에 따라 개발자의 지시 범위에서만 처리합니다.</li>
+            <li>재위탁: Singular의 데이터 처리 계약에는 미국의 Amazon Web Services, Inc.(AWS)가 데이터·클라우드 저장을 맡는 하위 처리자로 적혀 있습니다.</li>
+            <li>거부 방법과 효과: 동의하지 않거나 설정에서 측정을 끄면 됩니다. 거부해도 앱의 모든 기능을 이용할 수 있습니다.</li>
+          </ul>
+        </li>
+      </ul>
+      <p>자세한 처리 조건은 <a href="https://www.singular.net/terms/">Singular 약관의 Data Processing Agreement</a>를 참고해 주세요. <a href="https://www.singular.net/privacy-policy/">Singular 개인정보 처리방침</a>에는 웹사이트 방문자·기업 고객에 대한 내용도 있으므로, 그 전체가 이 앱의 수집 항목을 뜻하지는 않습니다.</p>
+
+      <h3>5. 이용자의 권리와 행사 방법</h3>
+      <p>이용자는 개인정보의 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 대리인을 통해서도 요청할 수 있습니다. 아래 이메일로 요청해 주시면 관련 법령에 따라 지체 없이 답변합니다.</p>
+      <p>다만 앱에는 로그인 계정이 없고, 앱 화면에 PostHog·Singular 식별자를 보여 주는 곳이 없습니다. 그래서 이메일 주소, 앱 버전, 사용 기간만으로는 특정 설치의 정보를 찾지 못할 수 있습니다. 요청을 받으면 알려 주신 정보로 대상을 찾을 수 있는지 확인해 찾을 수 있는 범위에서 처리하고, 찾을 수 없으면 그 사실과 이유를 알려 드립니다. 찾지 못한 정보도 3항의 보유 기간이 지나면 삭제됩니다.</p>
+      <p>앱은 아동을 포함한 이용자에게서 이름·이메일 같은 직접 식별 정보를 의도적으로 수집하지 않습니다. Singular 설치 경로 측정은 만 18세 이상만 동의할 수 있으며, PostHog 분석은 연령과 관계없이 위 1-가의 범위에서 동작합니다.</p>
+
+      <h3>6. 안전성 확보 조치</h3>
+      <ul>
+        <li>이름·연락처 같은 직접 식별 정보를 수집하지 않도록 설계하고, 조작 기록은 범주와 구간으로만 남깁니다. 터치 좌표 원본은 보내지 않습니다.</li>
+        <li>PostHog의 개인 프로필 생성, 화면 녹화, 화면·버튼 자동 기록, 오류 자동 수집 기능은 끈 상태로 사용합니다.</li>
+        <li>PostHog로 보내는 기록은 암호화된 연결(HTTPS)로 전송합니다.</li>
+        <li>Singular SDK는 동의 전에는 시작하지 않습니다.</li>
+      </ul>
+
+      <h3>7. 수집하지 않는 정보와 기기 기능</h3>
+      <p>앱은 이름, 이메일, 계정 정보, 광고 식별자(IDFA), 연락처, GPS 기반의 정확한 위치, 원시 터치 좌표·터치 식별자, 터치 압력·속도·이동 원시 데이터를 수집하지 않습니다. 지원되는 기기에서 햅틱 피드백을 사용하며 앱에 포함된 효과음을 재생합니다. 카메라, 마이크, 사진, 연락처나 위치 접근 권한은 요청하지 않습니다. 앱 안의 네트워크 전송은 PostHog 분석과, 동의한 경우의 Singular 설치 경로 측정뿐입니다.</p>
+
+      <h3>8. 개인정보 보호책임자와 문의</h3>
+      <ul>
+        <li>개인정보 보호책임자: Doyoon Lee(App Store 판매자, 말랑이 개발자)</li>
+        <li>이메일: <a href="mailto:mallangi.support@gmail.com">mallangi.support@gmail.com</a></li>
+      </ul>
+      <p>개인정보 문의, 권리 행사, PostHog·Singular 정보 삭제 요청은 위 이메일로 보내 주세요. 처리 범위는 5항과 같습니다.</p>
+
+      <h3>9. 권익 침해 구제 방법</h3>
+      <p>개인정보 침해에 대한 상담이나 분쟁 해결이 필요하면 아래 기관에 문의할 수 있습니다.</p>
+      <ul>
+        <li>개인정보분쟁조정위원회: 1833-6972 (<a href="https://www.kopico.go.kr">www.kopico.go.kr</a>)</li>
+        <li>개인정보침해신고센터: 국번 없이 118 (<a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a>)</li>
+        <li>대검찰청: 국번 없이 1301 (<a href="https://www.spo.go.kr">www.spo.go.kr</a>)</li>
+        <li>경찰청: 국번 없이 182 (<a href="https://ecrm.police.go.kr">ecrm.police.go.kr</a>)</li>
+      </ul>
+
+      <h3>10. 처리방침의 변경</h3>
+      <p>이 방침은 <time datetime="2026-12-15">2026년 12월 15일</time>부터 적용됩니다. 내용이 바뀌면 이 페이지에 시행일과 함께 게시합니다.</p>
+      <ul>
+        <li><a href="./2026-11-25.html">이전 방침: 2026년 11월 25일 적용 안내</a></li>
+        <li><a href="./2026-08-13.html" hreflang="en">이전 방침: 2026년 8월 13일 적용 안내(영문)</a></li>
+      </ul>
       <a class="top" href="#top">언어 선택으로 돌아가기 ↑</a>
     </article>
 
     <article class="card" id="en" lang="en" aria-labelledby="title-en" tabindex="-1">
       <h2 id="title-en">Privacy Policy · English</h2>
-      <p class="muted">Existing app-quality analytics notice effective: <time datetime="2026-11-25">November 25, 2026</time></p>
-      <p>Mallangi is a simple digital sensory toy app. We collect limited pseudonymous app-usage data through PostHog to understand which interactions are useful and to improve the app.</p>
-      <p class="notice"><strong>Version scope:</strong> The currently released version, 1.1.2, uses PostHog and does not include Singular installation measurement. The Singular notice below applies only to a future <strong>version that provides an installation-measurement choice screen</strong>. This feature has not been released yet.</p>
+      <p class="muted">Effective date: <time datetime="2026-12-15">December 15, 2026</time></p>
+      <p>Mallangi (말랑이 in Korean, もちもちスクイーズ in Japanese; “the app”) is a simple digital sensory toy app. The app’s developer (“we”) processes the limited information described below to improve the app and to measure advertising performance in aggregate. No account or login is required, and the app does not ask you to enter a name, email address, or phone number.</p>
+      <div class="notice">
+        <p><strong>Summary</strong></p>
+        <ul>
+          <li><strong>PostHog app-usage analytics:</strong> applies to all users. Processes a random installation identifier, interaction categories, device and app details, and IP address.</li>
+          <li><strong>Singular install measurement (optional):</strong> available from app version 1.2.0. Runs only if you confirm you are at least 18 and agree, and you can turn it off in Settings at any time.</li>
+          <li>Both services process data in the United States. We do not collect the advertising identifier (IDFA).</li>
+        </ul>
+      </div>
 
-      <h3>1. PostHog: existing app-quality analytics</h3>
-      <p>We collect app opens, play interaction categories (tap, drag, or stretch), a coarse touch area (center, left, right, top, or bottom), touch-count and duration ranges, selected squishy types and color changes, sound-setting changes, settings or support-link opens, and when the app asks for an App Store rating. We use a randomly generated app-installation identifier to distinguish event sequences on the same installation.</p>
-      <p>PostHog adds app version and build, bundle identifier, device model/type, operating-system version, screen dimensions, language, time zone, Wi-Fi or cellular connection category, TestFlight/sideload status, an anonymous session identifier, and the PostHog SDK version to events.</p>
-      <p>PostHog, Inc. processes this analytics data in the United States. PostHog receives the IP address of the device's network connection with each event, stores it, and uses it to estimate approximate location (country, region, and city level). The app does not request or use device location services. We do not use this PostHog analytics data for advertising, share it with advertising networks or data brokers, or combine it with third-party data. PostHog analytics does not track your activity across other apps or websites.</p>
-      <p><strong>PostHog analytics is separate from the Singular installation-measurement choice below.</strong> Declining or withdrawing installation measurement does not stop existing PostHog analytics.</p>
-
-      <h3>2. Singular: optional installation measurement in a future version</h3>
-      <p>We plan to add services from Singular Labs, Inc. to measure app installations and the start of app use following advertising. In that version, the Singular SDK starts only after you confirm that you are at least 18 and explicitly consent. Without consent, Singular does not run when the app starts. Users under 18 cannot participate in this measurement.</p>
-      <p>We do not collect your date of birth. Only your confirmation of being at least 18, your installation-measurement choice, and the consent-notice version are stored on your device. You can use every app feature if you decline.</p>
+      <h3>1. Information we process and why</h3>
+      <h4>A. PostHog app-usage analytics</h4>
       <ul>
-        <li><strong>Data that may be processed:</strong> installation and session information, IDFV (a device identifier scoped to an app vendor) or an SDK device identifier, device/OS/app information, and connection information such as IP address.</li>
-        <li><strong>Data to be excluded from transmission:</strong> IDFA (advertising identifier), name, email, date of birth, detailed Mallangi play interactions, and revenue information. We plan to configure the integration without clipboard-based attribution, deep links, or retargeting.</li>
+        <li><strong>Purpose:</strong> to understand which interactions are used so we can improve the app (app-quality analytics).</li>
+        <li><strong>Usage events:</strong> app opens, play interaction categories (tap, drag, or stretch), a coarse touch area (center, left, right, top, or bottom), touch-count and duration ranges, selected squishy types and color changes, sound-setting changes, opening settings, the privacy policy, the support page, or email support, and when the app asks for an App Store rating.</li>
+        <li><strong>Identifiers:</strong> a randomly generated installation identifier and an anonymous session identifier, used to tell apart event sequences from the same installation.</li>
+        <li><strong>Technical details:</strong> app name, version, build, and bundle identifier; device model/type; operating-system version; screen dimensions; language; time zone; Wi-Fi or cellular connection category; TestFlight/sideload status; and the PostHog SDK version.</li>
+        <li><strong>IP address and approximate location:</strong> PostHog receives and stores the IP address of the device’s network connection with each event and uses it to estimate approximate location (country, region, and city level). The app does not request or use device location services.</li>
+        <li><strong>How it is collected:</strong> events are created automatically while you use the app and sent over the internet. There is no separate consent step for this analytics.</li>
+        <li><strong>Legal basis (no consent step):</strong> for users in Korea, this processing is necessary to provide the app and maintain its quality, under Article 15(1)(4) of the Personal Information Protection Act (performance of a contract with you). The transfer to the United States for this outsourced processing relies on Article 28-8(1)(3)(a) of the same Act, by disclosing the details in section 4 in this policy.</li>
       </ul>
-      <p>Singular installation measurement is separate processing for advertising measurement. The advertising-use and sharing restrictions described above for PostHog analytics refer to that analytics service.</p>
+      <p>We do not use PostHog analytics data for advertising, share it with advertising networks or data brokers, or combine it with other companies’ data. PostHog analytics does not track your activity across other apps or websites.</p>
 
-      <h3>3. Installation-measurement consent and withdrawal</h3>
-      <p>You can decline on the installation-measurement choice screen and withdraw consent at any time in the app's settings. Withdrawal stops future Singular tracking and transmissions. <strong>It does not automatically delete data already sent.</strong> For deletion inquiries, use the contacts below. This choice and withdrawal apply only to Singular and do not turn off PostHog analytics.</p>
+      <h4>B. Singular install measurement (optional)</h4>
+      <ul>
+        <li><strong>Purpose:</strong> to measure advertising performance by counting app installs and opens and their sources in aggregate.</li>
+        <li><strong>Sharing with third parties:</strong> none. We do not pass the device-level information Singular receives to advertising networks or other companies, and as of December 15, 2026, no advertising network is connected to Singular. If we connect an advertising network in the future, we will update this policy first and, if required, ask for your permission through App Tracking Transparency.</li>
+        <li><strong>Conditions:</strong> available from app version 1.2.0. The Singular SDK starts only after you confirm that you are at least 18 and explicitly agree. Before you agree, or if you decline, Singular does not run even when you open the app. Users under 18 cannot take part. Every app feature remains available if you decline.</li>
+        <li><strong>Information processed:</strong> installation and app-open (session) information, IDFV (a device identifier scoped to an app vendor) or a Singular SDK device identifier, device/OS/app details, and connection information such as IP address. Singular may estimate approximate location (country or region level) from the IP address.</li>
+        <li><strong>Legal basis:</strong> your consent. The consent screen tells you what is sent, the recipient and its contact, the country, when and how data is sent, and the retention period. For users in Korea, the outsourced transfer to the United States relies, as for PostHog, on Article 28-8(1)(3)(a) of the Personal Information Protection Act, by disclosing the details in section 4 in this policy.</li>
+        <li><strong>Information not sent:</strong> the advertising identifier (IDFA), name, email, date of birth, and your squishy interactions. App version 1.2.0 has no in-app purchases. Clipboard-based install attribution, and automatic purchase tracking are turned off, Google on-device conversion measurement (ODM) integration is not used, and the app does not register deep-link handling.</li>
+        <li><strong>Apple SKAdNetwork:</strong> if you agree, the app records only a value indicating an install (0) with Apple’s aggregated install-measurement feature (SKAdNetwork).</li>
+      </ul>
 
-      <h3>4. International processing and retention</h3>
-      <p>PostHog analytics data is sent over the network to PostHog, Inc. in the United States during app use. If you consent in a future version offering installation measurement, the measurement data described above may be transmitted over the network to Singular Labs, Inc. in the United States while Singular is running. Singular's data-processing agreement lists AWS (Amazon Web Services, Inc.) in the United States as a subprocessor for data and cloud storage.</p>
-      <p>Retention of data processed by Singular is determined by the Service Entitlement applicable to Mallangi. See the <a href="https://www.singular.net/terms/">Data Processing Agreement in Singular's terms</a>. The <a href="https://www.singular.net/privacy-policy/">Singular privacy policy</a> also covers website visitors and business customers; its full list of data categories does not describe what the Mallangi app collects.</p>
+      <h4>C. Information stored only on your device</h4>
+      <p>Your install-measurement choice (allow or decline), whether you confirmed being at least 18, and the consent-notice version are stored only on your device. We never ask for or store your date of birth. The PostHog and Singular SDKs also store identifiers and settings they need on the device, similar to cookies on a website. Deleting the app removes the choice record and PostHog identifier that the app stored on the device.</p>
 
-      <h3>5. Data we do not collect and device features</h3>
-      <p>The app does not collect names, email addresses, account details, advertising identifiers (IDFA), contacts, GPS-based precise location, raw touch coordinates, touch identifiers, or raw touch-pressure, speed, and movement data. Mallangi uses haptic feedback on supported devices and plays sound effects bundled with the app. It does not request access to the camera, microphone, photos, contacts, or location.</p>
-      <p>No account creation or login is required. We do not knowingly collect direct identifiers such as names or email addresses from children or other users. Singular's age-18 confirmation applies only to installation measurement; existing PostHog analytics is described above.</p>
-      <p>In version 1.1.2, in-app network transmissions are limited to the PostHog analytics described above, with no other network features. Future versions offering installation measurement add Singular transmissions if you consent.</p>
+      <h4>D. Email inquiries</h4>
+      <p>If you email us, we use your email address and message only to reply, and keep them for 1 year after your inquiry is resolved, then delete them. This is separate from the information the app collects automatically.</p>
 
-      <h3>6. Questions and deletion requests</h3>
-      <p>For privacy questions or requests to delete PostHog or Singular data, contact <a href="mailto:mallangi.support@gmail.com">mallangi.support@gmail.com</a>. Please mention your app version and the service your request concerns. Because there is no login account, additional information may be needed to locate data for your installation. Deletion is not automatic. We will explain the next steps after identifying the relevant data and reviewing the scope of deletion supported by the service concerned, PostHog or Singular.</p>
-      <p>If you email us, we use the email address and message you provide to respond. This is separate from the data excluded from app collection above. You can also contact Singular about privacy at <a href="mailto:privacy@singular.net">privacy@singular.net</a>.</p>
-      <p><a href="./2026-08-13.html" hreflang="en">Previous policy: effective August 13, 2026 (English)</a></p>
+      <h3>2. Install-measurement consent and withdrawal</h3>
+      <p>You can decline on the install-measurement screen shown after you open the app. After agreeing, you can withdraw at any time in the app under <strong>Settings → Install measurement → Turn measurement off</strong>. Withdrawal stops future Singular measurement and transmissions, and Singular will not start on later launches. <strong>Data already sent is not deleted immediately;</strong> it is deleted when the retention period in section 3 ends. To request earlier deletion, see section 5. This choice applies only to Singular and does not turn off PostHog analytics.</p>
+
+      <h3>3. Retention and deletion</h3>
+      <ul>
+        <li><strong>PostHog:</strong> kept for 2 years from the date of collection, then deleted.</li>
+        <li><strong>Singular:</strong> kept for 2 years from the date of collection, then deleted.</li>
+        <li><strong>Email inquiries:</strong> kept for 1 year after the inquiry is resolved, then deleted.</li>
+        <li><strong>Data stored on the device:</strong> removed when you delete the app.</li>
+        <li><strong>How data is deleted:</strong> data exists only in electronic form and is deleted using each service’s deletion tools.</li>
+      </ul>
+
+      <h3>4. Service providers and international transfers</h3>
+      <p>We outsource analytics and measurement to the following US companies, so your information is transferred to the United States. Both act as processors on our behalf under a data processing agreement (DPA) with us. The legal basis for each transfer is in sections 1-A and 1-B.</p>
+      <ul>
+        <li><strong>PostHog Inc.</strong> (United States)
+          <ul>
+            <li>Data transferred: the information in section 1-A</li>
+            <li>Country: United States</li>
+            <li>When and how: each time an event occurs while you use the app, over an encrypted connection (HTTPS)</li>
+            <li>Purpose and retention: app-quality analytics; 2 years from the date of collection</li>
+            <li>Contact: 2261 Market Street #4008, San Francisco, CA 94114, USA · <a href="mailto:privacy@posthog.com">privacy@posthog.com</a> (<a href="https://posthog.com/privacy">PostHog privacy information</a>)</li>
+            <li>Safeguards: processes data only on our instructions under PostHog’s data processing agreement (DPA).</li>
+            <li>How to refuse: the app has no separate setting to turn off PostHog analytics. If you do not want this transfer, you can stop using and delete the app, and you can ask us to delete data already sent as described in section 5.</li>
+          </ul>
+        </li>
+        <li><strong>Singular Labs, Inc.</strong> (United States)
+          <ul>
+            <li>Data transferred: the information in section 1-B</li>
+            <li>Country: United States</li>
+            <li>When and how: over the internet while you open and use the app after you agree</li>
+            <li>Purpose and retention: install measurement; 2 years from the date of collection</li>
+            <li>Contact: <a href="mailto:privacy@singular.net">privacy@singular.net</a></li>
+            <li>Safeguards: processes data only on our instructions under the data processing agreement (DPA) in Singular’s terms.</li>
+            <li>Subprocessor: Singular’s data-processing agreement lists Amazon Web Services, Inc. (AWS) in the United States for data and cloud storage.</li>
+            <li>How to refuse: do not agree, or turn measurement off in Settings. Every app feature remains available.</li>
+          </ul>
+        </li>
+      </ul>
+      <p>See the <a href="https://www.singular.net/terms/">Data Processing Agreement in Singular’s terms</a> for details. The <a href="https://www.singular.net/privacy-policy/">Singular privacy policy</a> also covers website visitors and business customers, so its full list does not describe what this app collects.</p>
+
+      <h3>5. Your rights</h3>
+      <p>You can ask to access, correct, delete, or stop the processing of your personal information. You may also make a request through a representative. Email us and we will reply without undue delay as required by applicable law.</p>
+      <p>However, the app has no login account and does not show its PostHog or Singular identifiers anywhere on screen. Your email address, app version, and usage period alone may not be enough to find the data for a specific installation. When we receive a request, we check whether the details you give let us find the data, act on what we can find, and tell you if we cannot find it and why. Data we cannot find is still deleted when the retention period in section 3 ends.</p>
+      <p>We do not knowingly collect direct identifiers such as names or email addresses from children or other users. Only users who confirm they are at least 18 can agree to Singular install measurement. PostHog analytics works within the scope of section 1-A regardless of age.</p>
+
+      <h3>6. Security measures</h3>
+      <ul>
+        <li>The app is designed not to collect direct identifiers such as names or contact details, and records interactions only as categories and ranges. Raw touch coordinates are not sent.</li>
+        <li>PostHog person profiles, session replay, automatic screen and element capture, and automatic error capture are turned off.</li>
+        <li>Events sent to PostHog use an encrypted connection (HTTPS).</li>
+        <li>The Singular SDK does not start before you agree.</li>
+      </ul>
+
+      <h3>7. Information we do not collect and device features</h3>
+      <p>The app does not collect names, email addresses, account details, advertising identifiers (IDFA), contacts, GPS-based precise location, raw touch coordinates, touch identifiers, or raw touch-pressure, speed, and movement data. The app uses haptic feedback on supported devices and plays sound effects bundled with the app. It does not request access to the camera, microphone, photos, contacts, or location. In-app network transmissions are limited to PostHog analytics and, if you agree, Singular install measurement.</p>
+
+      <h3>8. Contact</h3>
+      <ul>
+        <li>Privacy contact: Doyoon Lee (App Store seller and developer of Mallangi)</li>
+        <li>Email: <a href="mailto:mallangi.support@gmail.com">mallangi.support@gmail.com</a></li>
+      </ul>
+      <p>Send privacy questions, rights requests, and requests to delete PostHog or Singular data to this address. What we can do is described in section 5.</p>
+
+      <h3>9. Changes to this policy</h3>
+      <p>This policy is effective from <time datetime="2026-12-15">December 15, 2026</time>. If it changes, we will post the update on this page with its effective date.</p>
+      <ul>
+        <li><a href="./2026-11-25.html">Previous policy: effective November 25, 2026</a></li>
+        <li><a href="./2026-08-13.html">Previous policy: effective August 13, 2026</a></li>
+      </ul>
       <a class="top" href="#top">Back to language selection ↑</a>
     </article>
 
     <article class="card" id="ja" lang="ja" aria-labelledby="title-ja" tabindex="-1">
       <h2 id="title-ja">プライバシーポリシー · 日本語</h2>
-      <p class="muted">従来のアプリ品質分析に関する案内の適用日：<time datetime="2026-11-25">2026年11月25日</time></p>
-      <p>Mallangiは、シンプルなデジタル感覚遊びアプリです。役立つ操作を把握してアプリを改善するため、名前の代わりにランダムな識別子を使う、限定的な利用情報をPostHogで分析します。</p>
-      <p class="notice"><strong>バージョンごとの適用範囲：</strong>現在公開されているバージョン1.1.2ではPostHogを使用し、Singularによるインストール測定は含まれていません。以下のSingularの案内は、今後<strong>インストール測定の選択画面を提供するバージョン</strong>にのみ適用されます。この機能はまだ公開されていません。</p>
+      <p class="muted">施行日：<time datetime="2026-12-15">2026年12月15日</time></p>
+      <p>もちもちスクイーズ（英語名 Mallangi、韓国語名 말랑이。以下「本アプリ」）は、シンプルなデジタル感覚遊びアプリです。本アプリの開発者（以下「開発者」）は、アプリの改善と、広告の効果を集計により計測するため、以下の限られた情報を取り扱います。アカウント作成やログインは不要で、本アプリで氏名・メールアドレス・電話番号を入力していただくことはありません。</p>
+      <div class="notice">
+        <p><strong>概要</strong></p>
+        <ul>
+          <li><strong>PostHogによるアプリ利用分析：</strong>すべての利用者が対象です。インストールごとのランダムな識別子、操作の区分、端末・アプリの情報、IPアドレスを取り扱います。</li>
+          <li><strong>Singularによるインストール計測（任意）：</strong>アプリのバージョン1.2.0から提供します。18歳以上であることを確認し、同意した場合にのみ動作し、設定からいつでもオフにできます。</li>
+          <li>どちらのサービスも米国で処理されます。広告識別子（IDFA）は取得しません。</li>
+        </ul>
+      </div>
 
-      <h3>1. PostHog：従来のアプリ品質分析</h3>
-      <p>アプリの起動、遊びの操作カテゴリ（タップ・ドラッグ・引き伸ばし）、おおまかなタッチ領域（中央・左・右・上・下）、タッチ数と継続時間の範囲、選択したスクイーズの種類と色の変更、サウンド設定の変更、設定画面やサポートリンクを開いたこと、App Storeでの評価を依頼したタイミングなどを収集します。同じインストールで発生したイベントの流れを区別するため、インストールごとにランダムに生成した識別子を使用します。</p>
-      <p>PostHogは、アプリのバージョン・ビルド・バンドル識別子、端末モデル・種類、OSバージョン、画面サイズ、言語、タイムゾーン、Wi-Fi・モバイル回線の区分、TestFlight・サイドロードの状態、匿名のセッション識別子、PostHog SDKのバージョンをイベントに追加します。</p>
-      <p>この分析情報は米国のPostHog, Inc.で処理されます。PostHogは各イベントとともに端末のネットワーク接続のIPアドレスを受信・保存し、おおよその位置（国・地域・都市レベル）を推定するために使用します。アプリは端末の位置情報サービスを要求したり使用したりしません。このPostHog分析情報を広告に利用したり、広告ネットワーク・データ仲介業者と共有したり、第三者の情報と組み合わせたりしません。PostHog分析によって他のアプリやウェブサイトでの活動を追跡することはありません。</p>
-      <p><strong>PostHog分析は、以下のSingularインストール測定の選択とは別です。</strong>インストール測定を拒否したり同意を撤回したりしても、従来のPostHog分析は継続します。</p>
-
-      <h3>2. Singular：今後のバージョンでの任意のインストール測定</h3>
-      <p>広告を通じたアプリのインストールと利用開始を測定するため、Singular Labs, Inc.のサービスを追加する予定です。対象バージョンでは、18歳以上であることを確認し、明示的に同意した場合にのみSingular SDKが開始されます。同意がない場合、アプリを起動してもSingularは動作しません。18歳未満の方はこの測定に参加できません。</p>
-      <p>生年月日は収集しません。18歳以上であることの確認結果、インストール測定の選択状態、同意案内のバージョンのみを端末に保存します。同意しなくても、アプリのすべての機能を利用できます。</p>
+      <h3>1. 取り扱う情報と利用目的</h3>
+      <h4>A. PostHogによるアプリ利用分析</h4>
       <ul>
-        <li><strong>処理される可能性のある情報：</strong>インストール・セッション情報、IDFV（開発元ごとの端末識別子）またはSDKの端末識別子、端末・OS・アプリ情報、IPアドレスなどの接続情報です。</li>
-        <li><strong>送信から除外する情報：</strong>IDFA（広告識別子）、名前、メールアドレス、生年月日、Mallangiでの詳細な遊びの操作、売上情報です。クリップボードによるインストール元の判定、ディープリンク、リターゲティングは利用しない構成にする予定です。</li>
+        <li><strong>利用目的：</strong>どの操作が使われているかを把握し、アプリを改善するため（アプリ品質分析）。</li>
+        <li><strong>利用記録：</strong>アプリの起動、遊びの操作区分（タップ・ドラッグ・引き伸ばし）、おおまかなタッチ領域（中央・左・右・上・下）、タッチ数と継続時間の範囲、選択したスクイーズの種類と色の変更、サウンド設定の変更、設定画面・プライバシーポリシー・サポートページ・メールでの問い合わせを開いたこと、App Storeの評価を依頼したタイミング。</li>
+        <li><strong>識別子：</strong>同じインストールで発生した記録を区別するため、インストールごとにランダムに生成した識別子と匿名のセッション識別子を使用します。</li>
+        <li><strong>技術情報：</strong>アプリ名・バージョン・ビルド・バンドル識別子、端末モデル・種類、OSバージョン、画面サイズ、言語、タイムゾーン、Wi-Fi・モバイル回線の区分、TestFlight・サイドロードの状態、PostHog SDKのバージョン。</li>
+        <li><strong>IPアドレスとおおよその位置：</strong>PostHogは各記録とともに端末のネットワーク接続のIPアドレスを受信・保存し、国・地域・都市レベルのおおよその位置を推定します。本アプリは端末の位置情報サービスを要求・使用しません。</li>
+        <li><strong>取得方法：</strong>アプリの利用中に記録が自動的に作成され、インターネット経由で送信されます。個別の同意手続きは設けていません。</li>
+        <li><strong>同意を得ずに取り扱う根拠：</strong>アプリの提供と品質の維持に必要な取扱いとして行います。韓国の個人情報保護法の対象となる利用者については、同法第15条第1項第4号（契約の履行）に基づき、米国への委託・移転は同法第28条の8第1項第3号イ（4の事項を本ポリシーで公開）に基づきます。</li>
       </ul>
-      <p>Singularのインストール測定は広告測定を目的とする別の処理です。上記のPostHog分析に関する広告利用・共有の制限の説明とは区別されます。</p>
+      <p>PostHogの分析情報を広告に利用したり、広告ネットワーク・データブローカーと共有したり、他社の情報と組み合わせたりしません。PostHog分析によって他のアプリやウェブサイトでの活動を追跡することはありません。</p>
 
-      <h3>3. インストール測定への同意と撤回</h3>
-      <p>インストール測定の選択画面で拒否でき、同意した後もアプリの設定からいつでも撤回できます。撤回すると、それ以降のSingularによる追跡と送信を停止します。<strong>すでに送信された情報が自動的に削除されるわけではありません。</strong>削除については以下の連絡先にお問い合わせください。この選択と撤回はSingularにのみ適用され、PostHog分析は停止しません。</p>
+      <h4>B. Singularによるインストール計測（任意）</h4>
+      <ul>
+        <li><strong>利用目的：</strong>本アプリのインストール数・起動数と流入経路を集計し、広告の効果を計測するため。</li>
+        <li><strong>第三者提供：</strong>ありません。Singularが受け取った端末単位の情報を広告媒体などの他社に提供することはなく、2026年12月15日時点でSingularに連携している広告媒体もありません。今後広告媒体と連携する場合は、事前に本ポリシーを改定し、必要に応じてアプリでトラッキングの許可（App Tracking Transparency）をお願いします。</li>
+        <li><strong>条件：</strong>アプリのバージョン1.2.0から提供します。18歳以上であることを確認し、明示的に同意した場合にのみSingular SDKが開始されます。同意する前や拒否した場合は、アプリを起動してもSingularは動作しません。18歳未満の方はこの計測に参加できません。同意しなくても、アプリのすべての機能を利用できます。</li>
+        <li><strong>取り扱う情報：</strong>インストール・アプリ起動（セッション）の情報、IDFV（開発元ごとの端末識別子）またはSingular SDKの端末識別子、端末・OS・アプリの情報、IPアドレスなどの接続情報。SingularはIPアドレスから国・地域レベルのおおよその位置を推定することがあります。</li>
+        <li><strong>取扱いの根拠：</strong>ご本人の同意。同意画面で、送信する情報、送信先とその連絡先、国名、送信の時期と方法、保存期間をお知らせします。韓国の個人情報保護法の対象となる利用者については、米国への委託・移転はPostHogと同じく同法第28条の8第1項第3号イ（4の事項を本ポリシーで公開）に基づきます。</li>
+        <li><strong>送信しない情報：</strong>広告識別子（IDFA）、氏名、メールアドレス、生年月日、スクイーズの操作内容。アプリのバージョン1.2.0にはアプリ内課金の機能はありません。クリップボードを使ったインストール元の判定、購入の自動記録はオフに設定し、Googleの端末内コンバージョン計測（ODM）の連携は使用せず、ディープリンクの処理は登録していません。</li>
+        <li><strong>Apple SKAdNetwork：</strong>同意した場合、Appleの集計型インストール計測機能（SKAdNetwork）に、インストールを示す値（0）のみを記録します。</li>
+      </ul>
 
-      <h3>4. 国外での処理と保存</h3>
-      <p>PostHog分析情報は、アプリ利用中にネットワークを通じて米国のPostHog, Inc.へ送信されます。今後インストール測定を提供するバージョンで同意した場合、Singularの動作中に上記の測定情報がネットワークを通じて米国のSingular Labs, Inc.へ送信され、処理される可能性があります。Singularのデータ処理契約には、米国のAWS（Amazon Web Services, Inc.）がデータ・クラウド保存のための再委託先として記載されています。</p>
-      <p>Singularが処理する情報の保存期間は、Mallangiに適用されるサービス契約（Service Entitlement）により定められます。<a href="https://www.singular.net/terms/">Singular利用規約内のData Processing Agreement</a>をご参照ください。<a href="https://www.singular.net/privacy-policy/">Singularのプライバシーポリシー</a>にはウェブサイト訪問者や企業顧客の情報に関する案内も含まれるため、その全項目がMallangiアプリの収集情報を示すものではありません。</p>
+      <h4>C. 端末内にのみ保存される情報</h4>
+      <p>インストール計測の選択（許可・拒否）、18歳以上であることの確認結果、同意案内のバージョンは端末内にのみ保存します。生年月日を尋ねたり保存したりすることはありません。PostHogとSingularのSDKも、動作に必要な識別子と設定値を端末に保存します。これはウェブサイトのCookieに近い役割です。アプリを削除すると、本アプリが端末に保存した選択の記録とPostHogの識別子も削除されます。</p>
 
-      <h3>5. 収集しない情報と端末機能</h3>
-      <p>アプリは、名前、メールアドレス、アカウント情報、広告識別子（IDFA）、連絡先、GPSに基づく正確な位置情報、タッチの生の座標・識別子、圧力・速度・移動の生データを収集しません。対応端末では触覚フィードバックを使用し、アプリに含まれる効果音を再生します。カメラ、マイク、写真、連絡先、位置情報へのアクセス権限は要求しません。</p>
-      <p>アカウント作成やログインは不要です。子どもを含む利用者から、名前やメールアドレスなどの直接識別情報を意図的に収集することはありません。Singularの18歳以上の確認はインストール測定にのみ適用され、従来のPostHog分析については上記のとおりです。</p>
-      <p>バージョン1.1.2のアプリ内ネットワーク送信は上記のPostHog分析に限られ、その他のネットワーク機能はありません。今後インストール測定を提供するバージョンでは、同意した場合にSingularへの送信が追加されます。</p>
+      <h4>D. メールでのお問い合わせ</h4>
+      <p>メールでお問い合わせいただいた場合、メールアドレスと内容は返信のためにのみ使用し、お問い合わせへの対応が完了した日から1年間保存した後に削除します。本アプリが自動的に取得する情報とは別のものです。</p>
 
-      <h3>6. お問い合わせと削除の依頼</h3>
-      <p>プライバシーに関するご質問やPostHog・Singularデータの削除依頼は、<a href="mailto:mallangi.support@gmail.com">mallangi.support@gmail.com</a>へお送りください。アプリのバージョンと対象サービスをお知らせいただくと確認に役立ちます。ログインアカウントがないため、該当するインストールのデータを探すために追加情報が必要な場合があります。削除は自動では行われません。対象の情報を特定し、PostHog・Singularの各サービスで対応できる範囲を確認したうえで、手順をご案内します。</p>
-      <p>お問い合わせメールで直接提供されたメールアドレスと内容は、返信のために使用します。これは上記のアプリで収集しない情報とは別です。Singularのプライバシーに関する連絡先は、<a href="mailto:privacy@singular.net">privacy@singular.net</a>です。</p>
-      <p><a href="./2026-08-13.html" hreflang="en">以前のポリシー：2026年8月13日適用の案内（英語）</a></p>
+      <h3>2. インストール計測への同意と撤回</h3>
+      <p>アプリの起動後に表示されるインストール計測の画面で拒否できます。同意した後も、アプリの<strong>設定 → インストール計測 → 計測をオフにする</strong>からいつでも撤回できます。撤回すると、以降のSingularによる計測と送信が停止し、次回以降の起動でもSingularは開始されません。<strong>すでに送信された情報はすぐには削除されず、</strong>3の保存期間が過ぎると削除されます。それより前の削除をご希望の場合は、5の方法でご依頼ください。この選択と撤回はSingularにのみ適用され、PostHog分析は停止しません。</p>
+
+      <h3>3. 保存期間と削除</h3>
+      <ul>
+        <li><strong>PostHog：</strong>取得日から2年間保存し、期間が過ぎると削除します。</li>
+        <li><strong>Singular：</strong>取得日から2年間保存し、期間が過ぎると削除します。</li>
+        <li><strong>メールでのお問い合わせ：</strong>対応が完了した日から1年間保存し、期間が過ぎると削除します。</li>
+        <li><strong>端末内の情報：</strong>アプリを削除すると削除されます。</li>
+        <li><strong>削除の方法：</strong>電子データとしてのみ取り扱い、各サービスが提供する削除機能で削除します。</li>
+      </ul>
+
+      <h3>4. 外部送信と外国にある第三者への提供</h3>
+      <p>本アプリは、分析と計測のため、以下の米国の事業者に情報を送信し、取扱いを委託しています。いずれも、開発者と結んだデータ処理契約（DPA）に基づき、開発者に代わって情報を処理する事業者です。外国への移転の根拠は、PostHogは1-A、Singularは1-Bに記載しています。</p>
+      <ul>
+        <li><strong>PostHog Inc.</strong>（米国）
+          <ul>
+            <li>送信される情報：1-Aの情報</li>
+            <li>送信先の国：米国</li>
+            <li>送信の時期と方法：アプリの利用中、記録が発生するたびに暗号化された通信（HTTPS）で送信</li>
+            <li>利用目的と保存期間：アプリ品質分析、取得日から2年間</li>
+            <li>連絡先：2261 Market Street #4008, San Francisco, CA 94114, USA・<a href="mailto:privacy@posthog.com">privacy@posthog.com</a></li>
+            <li>送信を望まない場合：本アプリにはPostHog分析だけをオフにする設定はありません。送信を望まない場合はアプリの利用を中止して削除でき、すでに送信された情報の削除は5の方法でご依頼いただけます。</li>
+          </ul>
+        </li>
+        <li><strong>Singular Labs, Inc.</strong>（米国）
+          <ul>
+            <li>送信される情報：1-Bの情報</li>
+            <li>送信先の国：米国</li>
+            <li>送信の時期と方法：同意後、アプリの起動・利用中にインターネット経由で送信</li>
+            <li>利用目的と保存期間：インストール計測、取得日から2年間</li>
+            <li>連絡先：<a href="mailto:privacy@singular.net">privacy@singular.net</a></li>
+            <li>再委託先：Singularのデータ処理契約には、データ・クラウド保存の再委託先として米国のAmazon Web Services, Inc.（AWS）が記載されています。</li>
+            <li>送信を望まない場合：同意しないか、設定から計測をオフにしてください。アプリのすべての機能を引き続き利用できます。</li>
+          </ul>
+        </li>
+      </ul>
+      <p><strong>米国の個人情報保護制度：</strong>米国には日本の個人情報保護法に相当する包括的な連邦法はなく、分野ごとの連邦法や州法（カリフォルニア州の消費者プライバシー法など）により保護されています。詳しくは、個人情報保護委員会が公表している<a href="https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/">外国における個人情報の保護に関する制度等の調査</a>（<a href="https://www.ppc.go.jp/files/pdf/USA_report.pdf">米国</a>）をご参照ください。</p>
+      <p><strong>送信先が講じる措置：</strong>PostHogとSingularは、いずれも開発者とのデータ処理契約（DPA）に基づき、処理者として開発者の指示の範囲内でのみ情報を取り扱います。Singularの契約は<a href="https://www.singular.net/terms/">Singularの約款に含まれるData Processing Agreement</a>、PostHogの取扱いは<a href="https://posthog.com/privacy">PostHogのプライバシー情報</a>でご確認いただけます。<a href="https://www.singular.net/privacy-policy/">Singularのプライバシーポリシー</a>にはウェブサイト訪問者や企業顧客に関する内容も含まれるため、その全項目が本アプリの取得情報を示すものではありません。</p>
+
+      <h3>5. 開示等のご請求</h3>
+      <p>ご本人の情報の開示、訂正、削除、利用停止をご希望の場合は、下記のメールアドレスまでご連絡ください。代理人によるご請求も受け付けます。法令に従い遅滞なく回答します。開示等のご請求に手数料はいただきません。</p>
+      <p>ただし、本アプリにはログインアカウントがなく、PostHogやSingularの識別子を画面に表示する機能もありません。そのため、メールアドレス、アプリのバージョン、利用期間だけでは、特定のインストールの情報を見つけられない場合があります。ご請求を受けた場合は、お知らせいただいた情報で対象を特定できるかを確認し、特定できた範囲で対応します。特定できない場合は、その旨と理由をお知らせします。特定できなかった情報も、3の保存期間が過ぎると削除されます。</p>
+      <p>本アプリは、子どもを含む利用者から、氏名やメールアドレスなどの直接識別情報を意図的に取得しません。Singularのインストール計測に同意できるのは18歳以上の方のみです。PostHog分析は年齢にかかわらず1-Aの範囲で動作します。</p>
+
+      <h3>6. 安全管理措置</h3>
+      <ul>
+        <li>氏名や連絡先などの直接識別情報を取得しない設計とし、操作の記録は区分と範囲のみで残します。タッチ座標の生データは送信しません。</li>
+        <li>PostHogの個人プロフィール作成、セッションリプレイ、画面・要素の自動記録、エラーの自動収集はオフにしています。</li>
+        <li>PostHogへの送信は暗号化された通信（HTTPS）で行います。</li>
+        <li>Singular SDKは同意前には開始しません。</li>
+      </ul>
+
+      <h3>7. 取得しない情報と端末の機能</h3>
+      <p>本アプリは、氏名、メールアドレス、アカウント情報、広告識別子（IDFA）、連絡先、GPSに基づく正確な位置情報、タッチの生の座標・識別子、圧力・速度・移動の生データを取得しません。対応端末では触覚フィードバックを使用し、アプリに含まれる効果音を再生します。カメラ、マイク、写真、連絡先、位置情報へのアクセス権限は要求しません。アプリ内のネットワーク送信は、PostHog分析と、同意した場合のSingularインストール計測のみです。</p>
+
+      <h3>8. お問い合わせ窓口</h3>
+      <ul>
+        <li>個人情報取扱事業者・窓口：Doyoon Lee（App Storeの販売元、もちもちスクイーズ（Mallangi）開発者）</li>
+        <li>メール：<a href="mailto:mallangi.support@gmail.com">mallangi.support@gmail.com</a></li>
+        <li>住所：ご請求があれば遅滞なくお知らせします。</li>
+      </ul>
+      <p>プライバシーに関するご質問、開示等のご請求、PostHog・Singularの情報の削除依頼、苦情のお申し出は、上記のメールアドレスへお送りください。対応できる範囲は5のとおりです。</p>
+
+      <h3>9. 本ポリシーの変更</h3>
+      <p>本ポリシーは<time datetime="2026-12-15">2026年12月15日</time>から適用されます。内容を変更する場合は、施行日とともにこのページに掲載します。</p>
+      <ul>
+        <li><a href="./2026-11-25.html">以前のポリシー：2026年11月25日適用の案内</a></li>
+        <li><a href="./2026-08-13.html" hreflang="en">以前のポリシー：2026年8月13日適用の案内（英語）</a></li>
+      </ul>
       <a class="top" href="#top">言語の選択に戻る ↑</a>
     </article>
   </main>
+  <script>
+    // 앱은 언어와 관계없이 같은 주소를 열므로, 주소에 #ko·#en·#ja가 없을 때만 기기 언어에 맞는 본문으로 이동한다.
+    (function () {
+      if (location.hash) return;
+      var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+      var id = lang.indexOf("ja") === 0 ? "ja" : (lang.indexOf("ko") === 0 ? "" : "en");
+      var target = id && document.getElementById(id);
+      if (target) target.scrollIntoView();
+    })();
+  </script>
 </body>
 </html>
